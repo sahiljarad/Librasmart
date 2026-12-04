@@ -101,3 +101,14 @@ desktop.ini
 
 coverage/
 .nyc_output/
+# Eclipse / Spring Tool Suite
+**/.classpath
+**/.project
+**/.settings/
+
+# Maven generated files
+**/target/
+
+# Frontend generated files
+**/node_modules/
+**/dist/
