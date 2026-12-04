@@ -33,7 +33,8 @@
 # ==========================================
 # SPRING BOOT LOCAL / SECRET CONFIGURATION
 # ==========================================
-
+# Hide Spring Boot configuration
+backend/src/main/resources/application.properties
 backend/src/main/resources/application-local.properties
 backend/src/main/resources/application-local.yml
 backend/src/main/resources/application-secret.properties
